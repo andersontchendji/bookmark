@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+<body>
+    <header class="desktop">
+        <img src="bookmark-landing-page-master/images/logo-bookmark.svg" alt="">
+        <ul>
+            <li><a href="#FEATURES">FEATURES</a></li>
+            <li><a href="#PRICING">PRICING</a></li>
+            <li><a href="#CONTACT">CONTACT</a></li>
+        </ul>
+        <button>LOGIN</button>
+    </header>
+    <header class="mobile">
+        <img src="bookmark-landing-page-master/images/logo-bookmark.svg" alt="Bookmark logo" class="mobile-logo">
+        <img src="bookmark-landing-page-master/images/icon-hamburger.svg" alt="Open menu" class="hamburger" id="hamburger-btn">
+    </header>
+
+    <!-- Mobile navigation overlay -->
+    <nav class="mobile-nav" id="mobile-nav" aria-hidden="true">
+        <div class="mobile-nav-header">
+            <img src="bookmark-landing-page-master/images/logo-bookmark.svg" alt="Bookmark logo" class="mobile-nav-logo">
+            <img src="bookmark-landing-page-master/images/icon-close.svg" alt="Close menu" class="close-btn" id="close-btn">
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#FEATURES">FEATURES</a></li>
+            <li><a href="#PRICING">PRICING</a></li>
+            <li><a href="#CONTACT">CONTACT</a></li>
+        </ul>
+        <button class="mobile-nav-login">LOGIN</button>
+        <div class="mobile-nav-social">
+            <a href="#"><img src="bookmark-landing-page-master/images/icon-facebook.svg" alt="Facebook"></a>
+            <a href="#"><img src="bookmark-landing-page-master/images/icon-twitter.svg" alt="Twitter"></a>
+        </div>
+    </nav>
+
+    <section id="Accueil">
+        <div id="Accueil-texte">
+            <h1>A Simple Bookmark <br> Manager</h1>
+            <p> A clean and simple interface to organize your favourite websites. Open a new browser tab and see your
+                sites load instantly. Try it for free. </p><br>
+            <div class="Accueil-B">
+                <button class="Accueil-button" id="Accueil-chrome">Get it on chrome</button>
+                <button class="Accueil-button" id="Accueil-firefox">Get it on Firefox</button>
+            </div>
+        </div>
+        <div>
+            <img src="bookmark-landing-page-master/images/illustration-hero.svg" alt="">
+        </div>
+    </section>
+    <div class="Accueil-bgc"></div>
+    <section id="FEATURES">
+        <div class="FEATURES-intro">
+            <h1>FEATURES</h1>
+            <p>Our aim is to make it quick and easy for you to access your favourite websites. Your bookmarks sync
+                between your devices so you can access them on the go. </p>
+        </div>
+
+        <div class="FEATURES-menu">
+            <table>
+                <tr>
+                    <td class="td-1"><a onclick="FEATURESmenu1('FEATURES-body')">Simple Bookmarking</a></td>
+                    <td class="td-2"><a onclick="FEATURESmenu2('FEATURES-body2')">Speedy Searching</a></td>
+                    <td class="td-3"><a onclick="FEATURESmenu3('FEATURES-body3')">Easy Sharing</a></td>
+                </tr>
+            </table>
+        </div><br>
+        <div id="FEATURES-allbody">
+            <div id="FEATURES-body">
+                <div>
+                    <img src="bookmark-landing-page-master/images/illustration-features-tab-1.svg" alt="">
+                </div>
+                <div class="FEATURES-texte">
+                    <br><br>
+                    <h1> Bookmark in one click</h1><br>
+                    <p>Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete
+                        control over how you manage your favourite sites.</p>
+                    <br>
+                    <button> More Info</button>
+                </div>
+            </div>
+            <div id="FEATURES-body2">
+                <div>
+                    <img src="bookmark-landing-page-master/images/illustration-features-tab-2.svg" alt="">
+                </div>
+                <div class="FEATURES-texte2">
+                    <br><br>
+                    <h1> Intelligent search</h1>
+                    <p>Our powerful search feature will help you find saved sites in no time at all. No need to trawl through all of your bookmarks.</p>
+                    <br>
+                    <button>More Info</button>
+                </div>
+            </div>
+            <div id="FEATURES-body3">
+                <div>
+                    <img src="bookmark-landing-page-master/images/illustration-features-tab-3.svg" alt="">
+                </div>
+                <div class="FEATURES-texte3">
+                    <br><br>
+                    <h1>Share your bookmarks</h1>
+                    <p> Easily share your bookmarks and collections with others. Create a shareable link that you can send at the click of a button.</p>
+                    <br>
+                    <button>More Info</button>
+                </div>
+            </div>
+        </div>
+        <div class="FEATURES-bgc"></div>
+    </section>
+    <section id="PRICING">
+        <div class="PRICING-intro">
+            <h1> Download the extension</h1>
+            <p>We’ve got more browsers in the pipeline. Please do let us know if you’ve got a favourite you’d like us to
+                prioritize. </p>
+        </div>
+        <div id="CARTES">
+            <div id="CARTES-chrome" class="CARTES-pricing">
+                <img src="bookmark-landing-page-master/images/logo-chrome.svg" alt="">
+                <h2>Add to chrome</h2>
+                <p>Minimum version 62</p>
+                <img src="bookmark-landing-page-master/images/bg-dots.svg" alt=""><br><br>
+                <button class="CARTES-button">Add & Install extension</button>
+            </div>
+            <div id="CARTES-firefox" class="CARTES-pricing">
+                <img src="bookmark-landing-page-master/images/logo-firefox.svg" alt="">
+                <h2>Add to Firefox</h2>
+                <p>Minimum version 55</p>
+                <img src="bookmark-landing-page-master/images/bg-dots.svg" alt=""><br><br>
+                <button class="CARTES-button">Add & Install extension</button>
+            </div>
+            <div id="CARTES-opera" class="CARTES-pricing">
+                <img src="bookmark-landing-page-master/images/logo-opera.svg" alt="">
+                <h2>Add to Opera</h2>
+                <p>Minimum version 46</p>
+                <img src="bookmark-landing-page-master/images/bg-dots.svg" alt=""><br><br>
+                <button class="CARTES-button">Add & Install extension</button>
+            </div>
+        </div><br><br>
+        <div id="QUESTIONS">
+            <h1>Frequently Asked Questions</h1>
+            <p>Here are some of our FAQs. If you have any other questions you’d like answered please feel free to email
+                us.</p>
+            <br><br>
+            <div id="QUESTIONS-table">
+                <hr>
+                <div class="questions-lab" onclick="questionfaq('reponse1', this)"><a>What is Bookmark?</a><img
+                        src="bookmark-landing-page-master/images/icon-arrow.svg" alt="" class="fleche"></div><br>
+                <div class="reponses" id="reponse1">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce tincidunt justo eget ultricies
+                        fringilla. Phasellus blandit ipsum quis quam ornare mattis.</p>
+                </div>
+                <hr>
+                <div class="questions-lab" onclick="questionfaq('reponse2', this)"><a>How can I request a new browser?</a><img
+                        src="bookmark-landing-page-master/images/icon-arrow.svg" alt=""  class="fleche"></div><br>
+                <div class="reponses" id="reponse2">
+                    <p>Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula.
+                        Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa,
+                        ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies.
+                        Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.</p>
+                </div>
+                <hr>
+                <div class="questions-lab" onclick="questionfaq('reponse3', this)"><a>Is there a mobile app?</a><img
+                        src="bookmark-landing-page-master/images/icon-arrow.svg" alt=""  class="fleche"></div><br>
+                <div class="reponses" id="reponse3">
+                    <p> Sed consectetur quam id neque fermentum accumsan. Praesent luctus vestibulum dolor, ut
+                        condimentum urna vulputate eget. Cras in ligula quis est pharetra mattis sit amet pharetra
+                        purus. Sed sollicitudin ex et ultricies bibendum. </p>
+                </div>
+                <hr>
+                <div class="questions-lab" onclick="questionfaq('reponse4', this)"><a> What about other Chromium browsers? </a><img
+                        src="bookmark-landing-page-master/images/icon-arrow.svg" alt=""  class="fleche"></div><br>
+                <div class="reponses" id="reponse4">
+                    <p> Integer condimentum ipsum id imperdiet finibus. Vivamus in placerat mi, at euismod dui. Aliquam
+                        vitae neque eget nisl gravida pellentesque non ut velit.</p>
+                </div>
+                <hr>
+            </div>
+        </div><br><br>
+        <div id="PRICING-button-info">
+            <button>More info</button>
+        </div>
+        <br><br>
+    </section>
+    <section id="CONTACT">
+        <br>
+        <h4> 3 5 , 0 0 0 + <a> A L R E A D Y </a> <a>J O I N E D </a></h4>
+        <h2>Stay up-to-date with <br>what we’re doing</h2>
+        <div id="CONTACT-mail">
+            <form action="">
+                <input type="email" placeholder="Enter your email address">
+                <button>Contact US</button>
+            </form>
+        </div>
+        <br><br>
+    </section>
+    <footer>
+        <div id="footer-logo">
+            <img src="bookmark-landing-page-master/images/logo-bookmark.svg" alt="">
+        </div>
+        <ul>
+            <li><a href="#FEATURES">FEATURES</a></li>
+            <li><a href="#PRICING">PRICING</a></li>
+            <li><a href="#CONTACT">CONTACT</a></li>
+        </ul>
+        <div id="SOCIAL-MEDIA">
+            <img src="bookmark-landing-page-master/images/icon-facebook.svg" alt="">
+            <img src="bookmark-landing-page-master/images/icon-twitter.svg" alt="">
+        </div>
+
+    </footer>
+    <script src="script/app.js"></script>
+</body>
+
+</html>
